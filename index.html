@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <div class="container">
+        <h1>✨ Age Calculator ✨</h1>
+
+        <div class="input-group">
+            <label for="birthdate">Enter Your Birth Date:</label>
+            <input type="date" id="birthdate" required>
+        </div>
+
+        <div class="button-group">
+            <button class="calculate-btn" onclick="calculateAge()">
+                Calculate Age
+            </button>
+            <button class="reset-btn" onclick="resetCalculator()">
+                Reset
+            </button>
+        </div>
+
+        <div class="result" id="result">
+            <div class="age-display" id="ageDisplay"></div>
+            <div class="detailed-info" id="detailedInfo"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
